@@ -1,0 +1,17 @@
+# Build output
+bin/
+obj/
+
+# Cyber Vault runtime data (database, preserved evidence) — never upload
+VaultData/
+*.db
+*.db-wal
+*.db-shm
+
+# Visual Studio / user-specific files
+.vs/
+*.user
+*.suo
+
+# Office lock files
+~$*
