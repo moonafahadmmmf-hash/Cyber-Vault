@@ -44,6 +44,14 @@ dotnet run --project CyberVault -- --data "D:\CyberVaultData"
 7. **Evidence Reports** → *Generate Report* → open it. *Verify a Report File…* shows the report is unchanged.
 8. Bonus: rename or delete the file and watch the `RENAMED` / `DELETED` alerts. *Verify Audit Log Integrity* shows the hash chain is intact.
 
+## Automated tests
+
+```powershell
+dotnet run --project CyberVault.Tests
+```
+
+Runs the whole scenario (baseline, modify, rename, delete, investigation, timeline, report, log tampering) in a temporary folder and prints PASS or FAIL for each check. It never touches your real vault data. The checks cover the services; the GUI screens are tested by hand with the demo script above.
+
 ## Limitations (stated honestly in the app and the report)
 
 - A hash mismatch shows that the **content changed**. It does not show **who** changed it or whether the change was malicious.
@@ -60,4 +68,6 @@ CyberVault/
   Services/                  HashService, VaultService, MonitorService, AuditService,
                              InvestigationService, TimelineService, ReportService
   UI/                        Theme, MainForm (sidebar), Dialogs, Views/* (one per module)
+CyberVault.Tests/
+  Program.cs                 end-to-end checks (console)
 ```

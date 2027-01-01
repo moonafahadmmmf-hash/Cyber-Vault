@@ -1,3 +1,4 @@
 <Solution>
   <Project Path="CyberVault/CyberVault.csproj" />
+  <Project Path="CyberVault.Tests/CyberVault.Tests.csproj" />
 </Solution>
