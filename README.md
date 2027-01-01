@@ -4,6 +4,21 @@ An OS-based file security and digital forensics investigation platform built as 
 
 **Workflow:** DETECT → VERIFY → MONITOR → INVESTIGATE → REPORT
 
+## Screenshots
+
+Taken with demo files. Grey blocks hide the computer name, user name and personal folder path.
+
+| | |
+|---|---|
+| **Dashboard**<br>![Dashboard](docs/screenshots/01-dashboard.png) | **File Security**<br>![File Security](docs/screenshots/02-file-security.png) |
+| **Integrity Checker**<br>![Integrity Checker](docs/screenshots/03-integrity-checker.png) | **Activity Monitor**<br>![Activity Monitor](docs/screenshots/04-activity-monitor.png) |
+| **Audit Logs**<br>![Audit Logs](docs/screenshots/05-audit-logs.png) | **Investigation**<br>![Investigation](docs/screenshots/06-investigation.png) |
+| **Forensic Timeline**<br>![Forensic Timeline](docs/screenshots/07-forensic-timeline.png) | **Evidence Reports**<br>![Evidence Reports](docs/screenshots/08-evidence-reports.png) |
+
+**Generated evidence report (first sections):**
+
+![Generated evidence report](docs/screenshots/09-evidence-report.png)
+
 ## How to run
 
 **Visual Studio 2026:** open `CyberVault.slnx` and press **F5**.
